@@ -10,7 +10,8 @@
 ### Experience
 
 - **시스웨어AI** | ERP 개발 *(2026.01 ~ 2026.06)*
-  - SQL 조회 성능 개선 (`90초 → 3초`, `33초 → 1초`)
+  - 서브쿼리 기반 레거시 쿼리를 JOIN 중심으로 재작성해 조회 속도 개선 (`90초 → 3초`, 1,500건 기준)
+  - 다중 JOIN 구간의 비효율적 실행 계획을 임시 테이블 방식으로 전환해 조회 속도 개선 (`33초 → 1초`)
 
 ---
 
@@ -35,8 +36,18 @@
 
 ---
 
+### Awards & Publication
+
+- **쌍용교육센터 11기 최종 팀 프로젝트 평가 1위** *(2025.11, [Check-In](https://github.com/roblej/check-in))*
+- **ICT 프로보노 공모전 입선** — 과학기술정보통신부 *(2024.12)*
+- **소프트웨어융합학과 학술제 장려상** — 홍익대학교 세종캠퍼스 *(2024.11)*
+- **IPACT 학술대회 논문우수상** — 국제문화기술진흥원 *(2024.06)*
+- **KCI 등재 논문 제1저자** — *3D Education Game Development for Treatment Assistance with High-Functioning Autism* (IJACT 2024 vol.12 no.3, [KCI](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003120342))
+
+---
+
 ### Education & Activities
 
-- **쌍용교육센터** 11기 *(2025.04 ~ 2025.11)*
+- **쌍용교육센터** 11기 Java 풀스택 개발자 양성과정 *(2025.04 ~ 2025.11)*
 - **홍익대학교 메타버스SW아카데미** 2·3기 *(2024.01 ~ 2024.12)*
 - **홍익대학교 세종캠퍼스** 소프트웨어융합학과 *(2021.09 ~ 2025.02)*
