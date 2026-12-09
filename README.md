@@ -42,7 +42,7 @@
 - **ICT 프로보노 공모전 입선** — 과학기술정보통신부 *(2024.12)*
 - **소프트웨어융합학과 학술제 장려상** — 홍익대학교 세종캠퍼스 *(2024.11)*
 - **IPACT 학술대회 논문우수상** — 국제문화기술진흥원 *(2024.06)*
-- **KCI 등재 논문 제1저자** — *3D Education Game Development for Treatment Assistance with High-Functioning Autism* (IJACT 2024 vol.12 no.3, [KCI](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003120342))
+- **KCI 등재 논문 제1저자** — *Three Dimensional(3D) Game Development for Treatment Assistance with High-Functioning Autism* (IJACT 2024 vol.12 no.3, [KCI](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003120342))
 
 ---
 
