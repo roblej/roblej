@@ -36,30 +36,26 @@ I measure bottlenecks and improve database queries, concurrency, and deployment 
 ### GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/roblej">
-    <picture>
-      <source
-        srcset="https://github-stats-extended.vercel.app/api?username=roblej&show_icons=true&theme=dark_github"
-        media="(prefers-color-scheme: dark)"
-      />
-      <img
-        src="https://github-stats-extended.vercel.app/api?username=roblej&show_icons=true&theme=light_github"
-        alt="Taein Jang's GitHub Stats"
-        height="165"
-      />
-    </picture>
-  </a>
-  <a href="https://github.com/roblej">
-    <picture>
-      <source
-        srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&theme=dark_github"
-        media="(prefers-color-scheme: dark)"
-      />
-      <img
-        src="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&theme=light_github"
-        alt="Top Languages"
-        height="165"
-      />
-    </picture>
-  </a>
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api?username=roblej&show_icons=true&theme=dark_github"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=roblej&show_icons=true&theme=light_github"
+      alt="Taein Jang's GitHub Stats"
+      height="165"
+    />
+  </picture>
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&theme=dark_github"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&theme=light_github"
+      alt="Top Languages"
+      height="165"
+    />
+  </picture>
 </p>
