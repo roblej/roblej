@@ -67,11 +67,11 @@
   </picture>
   <picture>
     <source
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&exclude_repo=check-in-frontend%2Ccheck-in-backend%2CGiO-Server%2CGiO-Client&theme=dark_github"
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&exclude_repo=check-in-frontend%2Ccheck-in-backend%2CGiO-Server%2CGiO-Client&theme=dark_github&v=2"
       media="(prefers-color-scheme: dark)"
     />
     <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&exclude_repo=check-in-frontend%2Ccheck-in-backend%2CGiO-Server%2CGiO-Client&theme=light_github"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&exclude_repo=check-in-frontend%2Ccheck-in-backend%2CGiO-Server%2CGiO-Client&theme=light_github&v=2"
       alt="Top Languages"
       height="165"
     />
