@@ -48,3 +48,36 @@
 - **쌍용교육센터** 11기 Java 풀스택 개발자 양성과정 *(2025.04 ~ 2025.11)*
 - **홍익대학교 메타버스SW아카데미** 2·3기 *(2024.01 ~ 2024.12)*
 - **홍익대학교 세종캠퍼스** 소프트웨어융합학과 *(2021.09 ~ 2025.02)*
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/roblej">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api?username=roblej&show_icons=true&theme=dark_github"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=roblej&show_icons=true&theme=light_github"
+        alt="Taein Jang's GitHub Stats"
+        height="165"
+      />
+    </picture>
+  </a>
+  <a href="https://github.com/roblej">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&theme=dark_github"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&theme=light_github"
+        alt="Top Languages"
+        height="165"
+      />
+    </picture>
+  </a>
+</p>

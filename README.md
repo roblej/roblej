@@ -30,3 +30,36 @@ I measure bottlenecks and improve database queries, concurrency, and deployment 
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
 </p>
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/roblej">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api?username=roblej&show_icons=true&theme=dark_github"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=roblej&show_icons=true&theme=light_github"
+        alt="Taein Jang's GitHub Stats"
+        height="165"
+      />
+    </picture>
+  </a>
+  <a href="https://github.com/roblej">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&theme=dark_github"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=roblej&layout=compact&theme=light_github"
+        alt="Top Languages"
+        height="165"
+      />
+    </picture>
+  </a>
+</p>
